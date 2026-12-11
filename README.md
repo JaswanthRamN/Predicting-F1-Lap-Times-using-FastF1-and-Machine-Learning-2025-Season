@@ -91,8 +91,8 @@ Compound_Soft: 0.1182
 
 1. Clone the repository or download the script:
    ```bash
-   git clone https://github.com/JaswanthRamN/Predicting-F1-Lap-Times-using-FastF1-and-Machine-Learning-2025-Season-.git
-   cd Predicting-F1-Lap-Times-using-FastF1-and-Machine-Learning-2025-Season-
+   git clone https://github.com/JaswanthRamN/Predicting-F1-Lap-Times-using-FastF1-and-Machine-Learning-2025-Season.git
+   cd Predicting-F1-Lap-Times-using-FastF1-and-Machine-Learning-2025-Season
    ```
 
 2. Install required libraries:
